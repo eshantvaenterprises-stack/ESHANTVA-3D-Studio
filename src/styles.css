@@ -2688,3 +2688,30 @@ p, h1, h2, h3 { margin-top: 0; }
 /* Stage 1 public surface + legal/recruitment foundation */
 .retail-unavailable,.track-page,.careers-page{min-height:65vh;display:grid;align-content:center;justify-items:start;gap:16px;padding-block:80px}.retail-unavailable h1,.track-page h1,.careers-page h1,.policies-page h1,.legal-page h1{max-width:820px;margin:0;font-family:var(--font-heading);font-size:clamp(40px,6vw,76px);line-height:.98}.retail-unavailable>p,.track-page>p,.careers-page>p,.policies-page header>p,.legal-header>p{max-width:760px;color:var(--text-secondary);line-height:1.7}.retail-unavailable-note{display:flex;gap:10px;max-width:720px;padding:14px;border:1px solid var(--border);background:#f7f4ed}.retail-unavailable-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.sv-visual-public{min-height:330px;display:grid;place-items:center;align-content:center;gap:20px;color:#e2e3df;background:linear-gradient(145deg,#262923,#11130f)}.sv-visual-public span{font-size:11px;font-weight:800;letter-spacing:.14em}.policies-page,.legal-page{padding-block:58px 100px}.policies-page>header{display:grid;justify-items:start;gap:14px;margin-bottom:38px}.policy-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.policy-grid>a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:22px;border:1px solid var(--border);background:white}.policy-grid>a>span,.policy-grid>a>small{grid-column:1/-1;color:var(--text-secondary);font-size:10px;text-transform:uppercase;letter-spacing:.08em}.policy-grid>a>strong{font-family:var(--font-heading);font-size:23px}.legal-header{display:grid;justify-items:start;gap:13px;margin:36px 0}.legal-header dl{display:flex;flex-wrap:wrap;gap:10px;margin:0}.legal-header dl div{padding:9px 12px;border:1px solid var(--border)}.legal-header dt{font-size:9px;text-transform:uppercase;letter-spacing:.08em}.legal-header dd{margin:3px 0 0;font-weight:750}.legal-review{display:flex;gap:12px;padding:18px;border:1px solid #d7ae67;background:#fff7e7}.legal-review p{margin:4px 0 0}.legal-body{display:grid;gap:28px;max-width:860px;margin-block:44px}.legal-body h2,.legal-decisions h2{font-family:var(--font-heading);font-size:29px}.legal-body p,.legal-body li,.legal-decisions li{line-height:1.75;color:var(--text-secondary)}.legal-decisions{max-width:860px;margin-bottom:35px;padding:24px;border:1px solid var(--border);background:#f5f2eb}.careers-principles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:min(900px,100%)}.careers-principles article{display:grid;gap:8px;padding:20px;border:1px solid var(--border);background:white}.careers-principles span{color:var(--text-secondary);line-height:1.6}
 @media(max-width:760px){.policy-grid{grid-template-columns:1fr}.careers-principles{grid-template-columns:1fr}.retail-unavailable-actions{display:grid;width:100%}.retail-unavailable-actions a{justify-content:center}.policies-page,.legal-page{padding-block:35px 75px}}
+
+/* Internal employee operations; uses the existing admin design tokens. */
+.employee-operations .admin-section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.employee-operations h2{display:flex;align-items:center;gap:9px}
+.employee-local-note{margin:16px 0;padding:13px 15px;border:1px solid #d9d5cc;background:#faf8f4}
+.employee-local-note p{margin:4px 0 0;color:#555960;font-size:.9rem}
+.employee-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.employee-metrics article{display:grid;gap:4px;padding:12px;border:1px solid #d9d5cc;background:#faf8f4}
+.employee-metrics strong{font-size:1.35rem;color:#17191d}
+.employee-metrics span{font-size:.86rem;color:#555960}
+.employee-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.employee-tabs button{padding:9px 12px;font:inherit;font-weight:750;border:1px solid #cfcac0;background:#fff;color:#17191d;cursor:pointer}
+.employee-tabs button[aria-pressed=true]{background:#17191d;color:#fff}
+.employee-field{display:grid;gap:6px;font-weight:700;min-width:0}
+.employee-field input,.employee-field select,.employee-field textarea,.employee-task-list select{min-height:42px;max-width:100%;border:1px solid #cfcac0;background:#faf9f6;color:#17191d;padding:9px;font:inherit}
+.employee-checks{display:grid;gap:0;margin:14px 0}
+.employee-checks label{display:flex;align-items:flex-start;gap:10px;border-bottom:1px solid #eeeae2;padding:12px 0;cursor:pointer}
+.employee-checks input{width:19px;height:19px;flex:none;margin:2px 0;accent-color:#a34925}
+.employee-checks input:checked+span{text-decoration:line-through;color:#6a6d72}
+.employee-task-form{display:grid;grid-template-columns:minmax(0,2fr) 100px minmax(130px,1fr) auto;gap:10px;align-items:end}
+.employee-task-list{display:grid;gap:8px;margin-top:15px}
+.employee-task-list article{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px;border:1px solid #eeeae2}
+.employee-task-list article>span{flex:1;min-width:140px;overflow-wrap:anywhere}
+.employee-task-list small{display:block;color:#555960}
+.employee-backup{display:flex;align-items:end;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.employee-metrics{grid-template-columns:1fr 1fr}.employee-task-form{grid-template-columns:1fr 1fr}.employee-task-form>label:first-child{grid-column:1/-1}}
+@media(max-width:430px){.employee-metrics,.employee-task-form{grid-template-columns:1fr}.employee-operations .admin-dashboard-link{width:100%}}

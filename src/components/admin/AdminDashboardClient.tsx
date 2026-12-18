@@ -9,6 +9,7 @@ import { getAdminAuthSession, onAdminAuthChange, signOutAdmin } from '@/lib/admi
 import type { AdminDashboardData } from '@/types/admin';
 import { AdminPhase3Nav } from '@/components/admin/AdminPhase3Nav';
 import { AdminMonthlyOperationalPanel } from './AdminMonthlyOperationalPanel';
+import { AdminEmployeeOperations } from './AdminEmployeeOperations';
 
 function withBase(path: string) { return `${siteConfig.basePath}${path}`; }
 
@@ -136,6 +137,7 @@ export function AdminDashboardClient() {
         </section>
 
         <AdminMonthlyOperationalPanel role={data.admin.role}/>
+        {activeUserId.current && <AdminEmployeeOperations key={activeUserId.current} userId={activeUserId.current} role={data.admin.role}/>}
 
         <section className="admin-phase-note" aria-labelledby="admin-phase-heading">
           <div><span className="admin-kicker">OPERATIONS</span><h2 id="admin-phase-heading">Operational modules</h2><p>Open a real server-authorized module. No placeholder links are shown.</p></div>
